@@ -1,0 +1,10 @@
+.marquee {
+  overflow: hidden;
+  display: flex;
+  width : 100%;
+}
+
+.marquee-track{
+    min-width: 100%;
+    flex-shrink: 0;
+}

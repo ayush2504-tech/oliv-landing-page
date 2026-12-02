@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-straight/css/uicons-bold-straight.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --animate-marquee: marquee 15s linear infinite;
+        @keyframes marquee {
+          0% {
+            transform: translateX(0%);
+          }
+          100% {
+            transform: translateX(-100%);
+          }
+        }
+      }
+      @utility hover-underline {
+        @apply relative inline-block after:content-[''] after:absolute after:bottom-0 after:left-0 after:h-[1px] after:w-0 after:bg-current after:transition-all after:duration-300 hover:after:w-full;
+      }
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="px-18 font-serif py-5">
+      <nav class="flex justify-between items-center py-1 px-1">
+        <section class="flex items-center gap-5">
+          <div>
+            <img
+              src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg"
+              alt=""
+              class="object-contain w-full"
+            />
+          </div>
+
+          <p class="rounded-full bg-[#edded5] px-3 py-2 text-sm">
+            We are hiring!
+          </p>
+        </section>
+
+        <section class="flex items-center py-2 gap-8">
+          <article class="flex justify-around gap-8 text-sm items-center">
+            <a href="#" class="px-2 py-1 w-fit hover-underline">Work</a>
+            <a href="#" class="px-2 py-1 w-fit hover-underline">Services</a>
+            <a href="#" class="px-2 py-1 w-fit hover-underline">About</a>
+            <a href="#" class="px-2 py-1 w-fit hover-underline">Blog</a>
+            <a href="#" class="px-2 py-1 w-fit hover-underline"
+              >Pages <i class="fi fi-rr-angle-small-down"></i
+            ></a>
+
+            <a class="flex items-center gap-1">
+              <p>Cart</p>
+              <p class="rounded-lg bg-red-200 w-fit px-0.5">0</p>
+            </a>
+
+            <button
+              class="py-3 px-4 rounded-full border-1 hover:bg-black hover:text-white transition-all duration-300 ease-in-out text-sm"
+            >
+              Get In Touch
+            </button>
+          </article>
+        </section>
+      </nav>
+    </header>
+
+    <main class="px-18">
+      <section class="pt-40 pb-40">
+        <div class="w-full max-w-[1320px] px-1">
+          <h1 class="capitalize text-8xl font-sans max-w-[20ch] mb-8">
+            Building Brands, One Success story at a time.
+          </h1>
+          <h4 class="capitalize text-lg max-w-[40ch] font-serif">
+            Create a Brand That Resonates: We Can Help You Define and
+            Communicate Your Unique Message.
+          </h4>
+        </div>
+        <button
+          class="text-gray-200 bg-black rounded-full px-8 py-4 hover:text-white mt-10"
+        >
+          Our Services
+        </button>
+      </section>
+
+      <section class="overflow-hidden w-full mb-4 py-8">
+        <div class="flex w-max">
+          <div class="animate-marquee flex shrink-0 items-center pr-16 gap-18">
+            <img
+              src="./public/logoipsum-283.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-280.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-221.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-282.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-218.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-212.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+          </div>
+          <div class="animate-marquee flex shrink-0 items-center pr-16 gap-18">
+            <img
+              src="./public/logoipsum-283.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-280.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-221.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-282.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-218.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+            <img
+              src="./public/logoipsum-212.png"
+              alt=""
+              class="h-12 w-auto object-contain"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="px-1 mt-15 mb-5 flex justify-between">
+        <div class="bg-[#f4f4f5] flex flex-col gap-6 px-12 py-18">
+          <h2 class="text-3xl">Brand Strategy</h2>
+          <p class="max-w-[22ch] text-lg">
+            We help businesses define their unique brand message and branding
+            positioning.
+          </p>
+          <a href="" class="underline">About Strategy</a>
+        </div>
+        <div class="bg-[#f4f4f5] flex flex-col gap-6 px-12 py-18">
+          <h2 class="text-3xl">Visual Identity</h2>
+          <p class="max-w-[22ch] text-lg">
+            We create visual elements such as logos, packaging, and marketing
+            materials for your brand.
+          </p>
+          <a href="" class="underline">About Visual</a>
+        </div>
+        <div class="bg-[#f4f4f5] flex flex-col gap-6 px-12 py-18">
+          <h2 class="text-3xl">Digital Marketing</h2>
+          <p class="max-w-[22ch] text-lg">
+            We help businesses to promote their brand online and create engaging
+            digital experiences.
+          </p>
+          <a href="" class="underline">About Marketing</a>
+        </div>
+        <div class="bg-[#f4f4f5] flex flex-col gap-6 px-12 py-18">
+          <h2 class="text-3xl max-w-[14ch]">Brand Management</h2>
+          <p class="max-w-[22ch] text-lg">
+            We help businesses to implement their brand across all touchpoints
+            and ensure consistency.
+          </p>
+          <a href="" class="underline">About Management</a>
+        </div>
+      </section>
+
+      <div class="w-full">
+        <p class="py-5 border-b-1 border-gray-400 text-sm uppercase mb-5">
+          Our Work
+        </p>
+
+        <div class="w-full flex justify-between mt-15">
+          <h2 class="text-5xl font-serif">Selected Work</h2>
+          <button
+            class="capitalize rounded-full px-6 py-3 border-1 text-sm hover:bg-black hover:text-white transition-all duration-300 ease-in-out"
+          >
+            all work
+          </button>
+        </div>
+        <section
+          class="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 mt-15"
+        >
+          <article class="group mb-4">
+            <div class="w-full overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b981e34f347cacdc73b6_project-01-thumb.webp"
+                alt=""
+                class="object-cover w-full group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="flex justify-between items-center mt-2">
+              <p class="text-lg font-semibold">Invision Studio</p>
+              <button
+                class="border-1 px-5 py-1 hover:bg-black hover:text-white rounded-full text-sm transition-colors duration-300 ease-in-out"
+              >
+                Marketing
+              </button>
+            </div>
+          </article>
+
+          <article class="group mb-4">
+            <div class="w-full overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b96d86c0c985079d8d60_project-02-thumb.webp"
+                alt=""
+                class="object-cover w-full group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="flex justify-between items-center mt-2">
+              <p class="text-lg font-semibold">Square Media</p>
+              <button
+                class="border-1 px-5 py-1 hover:bg-black hover:text-white rounded-full text-sm transition-colors duration-300 ease-in-out"
+              >
+                Branding
+              </button>
+            </div>
+          </article>
+
+          <article class="group mb-4">
+            <div class="w-full overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b953a2c1a5706f63bbe1_project-03-thumb.webp"
+                alt=""
+                class="object-cover w-full group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="flex justify-between items-center mt-2">
+              <p class="text-lg font-semibold">Vision Design</p>
+              <button
+                class="border-1 px-5 py-1 hover:bg-black hover:text-white rounded-full text-sm transition-colors duration-300 ease-in-out"
+              >
+                Social Media
+              </button>
+            </div>
+          </article>
+
+          <article class="group mb-4">
+            <div class="w-full overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b943f334e17d7007a0ea_project-04-thumb.webp"
+                alt=""
+                class="object-cover w-full group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="flex justify-between items-center mt-2">
+              <p class="text-lg font-semibold">Design Bros</p>
+              <button
+                class="border-1 px-5 py-1 hover:bg-black hover:text-white rounded-full text-sm transition-colors duration-300 ease-in-out"
+              >
+                Marketing
+              </button>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <section class="mt-15">
+        <p class="py-5 border-b-1 border-gray-400 text-sm uppercase mb-5">
+          Our Values
+        </p>
+
+        <div class="grid grid-cols-4 gap-8">
+          <article class="w-full bg-[#f1f5f9] flex flex-col gap-30 px-10 py-12">
+            <div class="flex flex-col gap-10">
+              <h3 class="text-base capitalize">services</h3>
+              <p class="max-w-[17ch] text-2xl">Our Approach to Branding.</p>
+            </div>
+            <button class="px-6 py-4 bg-black text-white rounded-full w-fit">
+              About Oliv <i class="fi fi-bs-arrow-up-right text-xs"></i>
+            </button>
+          </article>
+
+          <article class="w-full bg-[#f1f6f5] flex flex-col gap-50 px-10 py-12">
+            <p class="max-w-[20ch] uppercase">Helping Brands Stand Out</p>
+            <p class="max-w-[14ch] text-2xl uppercase">
+              Bold Moves, Big Impact.
+            </p>
+          </article>
+          <article class="w-full bg-[#f8f8f8] flex flex-col gap-50 px-10 py-12">
+            <p class="max-w-[20ch] uppercase">How We Work with Our Client</p>
+            <p class="max-w-[14ch] text-2xl uppercase">
+              Honesty is the Best Policy.
+            </p>
+          </article>
+          <article class="hidden lg:block"></article>
+          <article class="hidden lg:block"></article>
+          <article class="w-full bg-[#f8f8f8] flex flex-col gap-50 px-10 py-12">
+            <p class="max-w-[20ch] uppercase">Collaboration is Key</p>
+            <p class="max-w-[20ch] text-2xl uppercase">
+              Building Strong Partnerships.
+            </p>
+          </article>
+          <article class="w-full bg-[#f8ede3] flex flex-col gap-50 px-10 py-12">
+            <p class="max-w-[20ch] uppercase">Our Approach</p>
+            <p class="max-w-[14ch] text-2xl uppercase">
+              Achieving Real Results.
+            </p>
+          </article>
+          <article class="w-full bg-[#fffae7] flex flex-col gap-50 px-10 py-12">
+            <p class="max-w-[20ch] uppercase">Our Philosophy</p>
+            <p class="max-w-[20ch] text-2xl uppercase">
+              Building Trust, Not Pitching.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mt-15 pt-20 pb-60">
+        <div class="w-full px-90">
+          <p class="max-w-[22ch] text-5xl leading-[50px] font-serif text-left">
+            Crafting Exceptional Digital Experiences Across Al Platforms: Our
+            Goal at Øliv.
+          </p>
+        </div>
+        <div class="flex items-center gap-4 pl-90 pr-80 mt-10">
+          <p class="max-w-[35ch] text-lg">
+            At Øliv, our goal is to craft exceptional digital experiences across
+            all platforms. In today's digitally driven world, having a strong
+            online presence is paramount for businesses to connect with their
+            target audience effectively. We understand the importance of
+            delivering seamless and engaging experiences that leave a lasting
+            impression.
+          </p>
+          <p class="max-w-[35ch] text-lg">
+            Our team of skilled designers, developers, and digital strategists
+            collaborate to create customized digital solutions tailored to your
+            unique business needs. Whether it's designing a user-friendly
+            website, developing a mobile application, or enhancing your
+            e-commerce platform, we strive to provide solutions that not only
+            meet but exceed your expectations.
+          </p>
+        </div>
+      </section>
+
+      <section class="mb-10">
+        <p class="py-5 border-b-1 border-gray-400 text-sm uppercase mb-5">
+          Our Team
+        </p>
+
+        <div class="w-full flex justify-between mt-15">
+          <h2 class="text-5xl font-serif">Our Team of Experts</h2>
+          <button
+            class="capitalize rounded-full px-6 py-3 border-1 text-sm hover:bg-black hover:text-white transition-all duration-300 ease-in-out"
+          >
+            About Us
+          </button>
+        </div>
+
+        <div class="grid grid-cols-4 gap-10 mt-8">
+          <article class="flex flex-col gap-6 bg-[#f1f6f5] px-15 py-15">
+            <h3 class="uppercase">join the team</h3>
+            <p class="max-w-[10ch] text-3xl font-serif">
+              Want to shape the future of branding?
+            </p>
+            <p class="max-w-[22ch]">
+              Join us and shape the future of branding today!
+            </p>
+            <button
+              class="w-fit px-6 py-4 bg-black text-white rounded-full mt-15"
+            >
+              About Olive
+            </button>
+          </article>
+
+          <article class="flex flex-col gap-6">
+            <div class="w-full">
+              <img
+                src="https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2e0a57ab81ad90f31f_team-02-p-500.webp"
+                alt=""
+                class="object-cover"
+              />
+            </div>
+            <div class="flex items-center justify-between">
+              <p class="text-xl font-serif">Devon Lane</p>
+              <button
+                class="capitalize px-4 py-1 rounded-full border-1 text-sm hover:text-white hover:bg-black duration-300 ease-linear font-serif"
+              >
+                branding
+              </button>
+            </div>
+          </article>
+          <article class="flex flex-col gap-6">
+            <div class="w-full">
+              <img
+                src="https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ed7fe4b9a5bef7ee1_team-03-p-500.webp"
+                alt=""
+                class="object-cover"
+              />
+            </div>
+            <div class="flex items-center justify-between">
+              <p class="text-xl font-serif">Chris Watson</p>
+              <button
+                class="capitalize px-4 py-1 rounded-full border-1 text-sm hover:text-white hover:bg-black duration-300 ease-linear font-serif"
+              >
+                branding
+              </button>
+            </div>
+          </article>
+          <article class="flex flex-col gap-6">
+            <div class="w-full">
+              <img
+                src="https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ecddac415070de2e8_team-01-p-500.webp"
+                alt=""
+                class="object-cover"
+              />
+            </div>
+            <div class="flex items-center justify-between">
+              <p class="text-xl font-serif">Annette Black</p>
+              <button
+                class="capitalize px-4 py-1 rounded-full border-1 text-sm hover:text-white hover:bg-black duration-300 ease-linear font-serif"
+              >
+                branding
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mt-38 pl-130 flex flex-col gap-10">
+        <article class="flex gap-15">
+          <!-- Left column containing the logo -->
+          <div class="flex items-start">
+            <img
+              src="./public/logoipsum-212.png"
+              alt="Client Logo"
+              class="h-9 w-auto object-contain"
+            />
+          </div>
+
+          <div class="flex flex-col gap-8">
+            <p class="max-w-[35ch] text-3xl font-serif">
+              “We couldn't be happier with the branding strategy developed.”
+            </p>
+            <p class="max-w-[80ch]">
+              We approached Øliv for a complete rebranding of our company and we
+              couldn't be happier with the results. Their market research and
+              analysis helped us define our target audience and unique brand
+              positioning. Their team then created a visually compelling logo
+              and consistent branding across all touchpoints
+            </p>
+            <p class="max-w-[80ch]">
+              The new brand has helped us stand out in the market and increase
+              sales. We highly recommend Øliv to any business looking to rebrand
+              or refresh their brand.
+            </p>
+          </div>
+        </article>
+        <article class="flex gap-15">
+          <!-- Left column containing the logo -->
+          <div class="flex items-start">
+            <img
+              src="./public/logoipsum-216.png"
+              alt="Client Logo"
+              class="h-9 w-auto object-contain"
+            />
+          </div>
+
+          <div class="flex flex-col gap-8">
+            <p class="max-w-[35ch] text-3xl font-serif">
+              “Expert Brand Management from Øliv”
+            </p>
+            <p class="max-w-[80ch]">
+              As a growing business, it was important for us to have a strong
+              and consistent brand. Øliv's brand management services helped us
+              to achieve this. They conducted a thorough brand audit and
+              provided valuable insights and recommendations.
+            </p>
+            <p class="max-w-[80ch]">
+              Their ongoing monitoring and implementation of our brand has
+              helped us maintain consistency and stay aligned with our business
+              goals. We couldn't be happier with the results and highly
+              recommend Øliv's brand management services.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="mt-20 bg-[#f1f6f5] w-full flex gap-60 px-25 py-25">
+        <p class="w-fit">contact</p>
+        <div class="flex flex-col gap-10">
+          <p class="text-6xl/20 max-w-[20ch] font-serif">
+            Let's start building your brand's unique story together.
+          </p>
+          <p class="text-xl max-w-[40ch]">
+            Want to see what a difference a strong brand can make? Request a
+            consultation today.
+          </p>
+          <button
+            class="w-fit capitalize font-serif text-sm px-9 py-4 bg-black rounded-full text-white mt-5"
+          >
+            get in Touch
+          </button>
+        </div>
+      </section>
+
+      <section class="mt-15">
+        <p class="py-5 border-b-1 border-gray-400 text-sm uppercase mb-5">
+          blog
+        </p>
+
+        <div class="w-full flex justify-between mt-15">
+          <h2 class="text-5xl font-serif">Insights of Branding</h2>
+          <button
+            class="capitalize rounded-full px-6 py-3 border-1 text-sm hover:bg-black hover:text-white transition-all duration-300 ease-in-out"
+          >
+            see all
+          </button>
+        </div>
+        <div class="grid grid-cols-4 gap-10 mt-8">
+          <article class="group">
+            <div class="overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6926c3e0cadb265cce971_post-01-thumb-p-500.webp"
+                alt=""
+                class="w-full object-cover group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="font-serif flex flex-col gap-4 mt-2">
+              <p class="text-lg">
+                The Importance of a Strong Brand Positioning
+              </p>
+              <p class="cursor-pointer">Read More</p>
+            </div>
+          </article>
+
+          <article class="group">
+            <div class="overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692830763057ff261e841_post-02-thumb-p-500.webp"
+                alt=""
+                class="w-full object-cover group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="font-serif flex flex-col gap-4 mt-2">
+              <p class="text-lg">
+                Creating a Consistent Brand Identity Across All Touchpoints
+              </p>
+              <p class="cursor-pointer">Read More</p>
+            </div>
+          </article>
+
+          <article class="group">
+            <div class="overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c69293cb2ab32755a1a6d7_post-03-thumb-p-500.webp"
+                alt=""
+                class="w-full object-cover group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="font-serif flex flex-col gap-4 mt-2">
+              <p class="text-lg">
+                The Role of Market Research in Branding Strategy
+              </p>
+              <p class="cursor-pointer">Read More</p>
+            </div>
+          </article>
+
+          <article class="group">
+            <div class="overflow-hidden">
+              <img
+                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692a30a57ab0d6c9128fe_post-04-thumb-p-500.webp"
+                alt=""
+                class="w-full object-cover group-has-hover:scale-110 transition-transform duration-800 ease-linear"
+              />
+            </div>
+            <div class="font-serif flex flex-col gap-4 mt-2">
+              <p class="text-lg">The Impact of Social Media on Branding</p>
+              <p class="cursor-pointer">Read More</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="px-18">
+      <section class="mt-15 mb-20">
+        <div class="grid grid-cols-4 gap-10 mt-8">
+          <article class="">
+            <img
+              src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg"
+              alt=""
+              class="h-7 w-auto object-contain"
+            />
+            <div class="flex gap-8 mt-5">
+              <div
+                class="h-7 w-7 bg-[#f0f4e7] flex items-center justify-center"
+              >
+                <i class="ri-instagram-line text-2xl"></i>
+              </div>
+              <div
+                class="h-7 w-7 bg-[#f0f4e7] flex items-center justify-center"
+              >
+                <i class="ri-twitter-fill text-2xl"></i>
+              </div>
+              <div
+                class="h-7 w-7 bg-[#f0f4e7] flex items-center justify-center"
+              >
+                <i class="fi fi-brands-atandt text-2xl"></i>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col gap-5">
+            <p class="border-b-1 border-gray-300 py-0.5 text-xl">Pages</p>
+            <div class="flex flex-col gap-5">
+              <a href="#" class="w-fit hover-underline">Home</a>
+              <a href="#" class="w-fit hover-underline">Services</a>
+              <a href="#" class="w-fit hover-underline">About</a>
+              <a href="#" class="w-fit hover-underline">Jobs</a>
+              <a href="#" class="w-fit hover-underline">Contact</a>
+            </div>
+            <button
+              class="w-fit text-white bg-black text-sm px-6 py-4 rounded-full"
+            >
+              More Templates
+            </button>
+          </article>
+          <article class="flex flex-col gap-5">
+            <p class="border-b-1 border-gray-300 py-0.5 text-xl">CMS</p>
+            <div class="flex flex-col gap-5">
+              <a href="#" class="w-fit hover-underline">Work</a>
+              <a href="#" class="w-fit hover-underline">Work Single</a>
+              <a href="#" class="w-fit hover-underline">Blog</a>
+              <a href="#" class="w-fit hover-underline">Blog Single</a>
+              <a href="#" class="w-fit hover-underline">Shop</a>
+              <a href="#" class="w-fit hover-underline">Shop Single</a>
+            </div>
+          </article>
+          <article class="flex flex-col gap-5">
+            <p class="border-b-1 border-gray-300 py-0.5 text-xl">
+              Utility Pages
+            </p>
+            <div class="flex flex-col gap-5">
+              <a href="#" class="w-fit hover-underline">404 Error page</a>
+              <a href="#" class="w-fit hover-underline">Password Protected</a>
+              <a href="#" class="w-fit hover-underline">Styleguide</a>
+              <a href="#" class="w-fit hover-underline">Licensing</a>
+              <a href="#" class="w-fit hover-underline">Changelog</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="border-t-1 border-gray-300 flex justify-between py-6 text-sm text-gray-500"
+      >
+        <div>
+          <p>
+            <i class="ri-copyright-line"></i> Made by
+            <span class="underline text-black cursor-pointer"
+              >Ayush Meshram</span
+            >
+            powered by
+            <span class="underline text-black cursor-pointer">Webflow</span>
+          </p>
+        </div>
+        <div class="flex gap-5">
+          <p>Privacy</p>
+          <p>Imprint</p>
+        </div>
+      </section>
+    </footer>
+  </body>
+</html>
